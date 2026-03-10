@@ -1,0 +1,42 @@
+================================================================================
+LOAN DEFAULT PREDICTION MODEL - FINAL REPORT
+================================================================================
+
+[DATASET SUMMARY]
+  * Training Samples: 40,756
+  * Test Samples: 6,517
+  * Number of Features: 22
+
+[MODELS EVALUATED]
+  * Logistic Regression
+  * Random Forest
+  * XGBoost
+
+[PERFORMANCE COMPARISON]
+
+Logistic Regression:
+  Accuracy:  0.8153
+  Precision: 0.5547
+  Recall:    0.7778
+  F1 Score:  0.6475
+  ROC-AUC:   0.8717
+
+Random Forest:
+  Accuracy:  0.9085
+  Precision: 0.8187
+  Recall:    0.7461
+  F1 Score:  0.7807
+  ROC-AUC:   0.9227
+
+XGBoost:
+  Accuracy:  0.9271
+  Precision: 0.9308
+  Recall:    0.7194
+  F1 Score:  0.8116
+  ROC-AUC:   0.9304
+
+[SELECTED MODEL]: XGBoost
+  Threshold: 0.60
+
+[STATUS]: SYSTEM READY FOR DEPLOYMENT
+  The model can now be used to evaluate new loan applications.
